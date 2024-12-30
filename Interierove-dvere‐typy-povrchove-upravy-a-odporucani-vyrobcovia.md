@@ -1,5 +1,3 @@
-# Interiérové dvere: Typy, povrchové úpravy a odporúčaní výrobcovia
-
 Interiérové dvere sú kľúčovým prvkom každého interiéru. Poskytujú funkčné oddelenie priestorov, zvukovú izoláciu a prispievajú k celkovému dizajnu miestnosti. Tento text sa zameriava na typy interiérových dverí, povrchové úpravy a popredných výrobcov, ktorí ponúkajú kvalitné riešenia pre vaše potreby.
 
 ---
