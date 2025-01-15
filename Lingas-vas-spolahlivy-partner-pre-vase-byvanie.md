@@ -64,7 +64,6 @@ Zabezpečíme spoľahlivú dopravu priamo na miesto určenia, nech sa nachádzat
 ## Kontakt
 
 - **Adresa:** Sv. Anny 1, 034 01 Ružomberok
-- **Telefón:** [Doplňte kontaktné údaje]
 - **Webová stránka:** [www.lingas.sk](https://www.lingas.sk)
 
 Lingas, s.r.o., je váš spoľahlivý partner pre všetky potreby v oblasti dverí, zárubní a podláh. Kontaktujte nás a presvedčte sa o našej kvalite a odbornosti!
